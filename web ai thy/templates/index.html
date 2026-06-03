@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Agent</title>
+
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>AI Agent</h1>
+
+    <div class="modes">
+
+        <button class="mode active" data-mode="general">
+            General
+        </button>
+
+        <button class="mode" data-mode="coding">
+            Coding
+        </button>
+
+        <button class="mode" data-mode="creative">
+            Creative
+        </button>
+
+        <button class="mode" data-mode="research">
+            Research
+        </button>
+
+    </div>
+
+    <textarea
+        id="question"
+        placeholder="Ask anything..."
+    ></textarea>
+
+    <button id="askBtn">
+        Generate Answer
+    </button>
+
+    <div id="loading">
+        Thinking...
+    </div>
+
+    <div id="result"></div>
+
+</div>
+
+<script src="/static/app.js"></script>
+
+</body>
+</html>
